@@ -47,7 +47,7 @@ dependencies {
     implementation("io.micrometer:micrometer-registry-prometheus:1.18.0")
     implementation("io.micrometer:micrometer-core:1.18.0")
     implementation("org.jooq:jooq:$jooqVersion")
-    implementation("org.postgresql:postgresql:42.7.14")
+    implementation("org.postgresql:postgresql:42.7.15")
     implementation("com.zaxxer:HikariCP:7.1.0")
     implementation("org.liquibase:liquibase-core:4.33.0")
     implementation("com.sksamuel.hoplite:hoplite-core:3.0.7")
@@ -62,7 +62,7 @@ dependencies {
 
     jooqGenerator("org.jooq:jooq-meta:$jooqVersion")
     jooqGenerator("org.jooq:jooq-codegen:$jooqVersion")
-    jooqGenerator("org.postgresql:postgresql:42.7.14")
+    jooqGenerator("org.postgresql:postgresql:42.7.15")
 
     runtimeOnly("ch.qos.logback:logback-classic:1.6.8")
 
