@@ -1,6 +1,6 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
-val ktorVersion = "3.6.1"
+val ktorVersion = "3.6.2"
 val kotlinxSerializationVersion = "1.9.0"
 val msgpackVersion = "0.6.1"
 val jooqVersion = "3.21.10"
